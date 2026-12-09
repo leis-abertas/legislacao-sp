@@ -1,0 +1,5 @@
+# originais, índices e provas não são versionados aqui
+_fonte/
+_indice/
+.DS_Store
+*.tmp
